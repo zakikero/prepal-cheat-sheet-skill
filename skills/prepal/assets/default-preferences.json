@@ -26,7 +26,31 @@
     "paragraph_space_after_pt": 0,
     "body_alignment": "justified",
     "table_header_fill": "DDEBF7",
-    "automatic_font_shrinking": false
+    "automatic_font_shrinking": false,
+    "column_flow": "continuous",
+    "heading_space_before_pt": 2,
+    "subheading_font_pt": 7,
+    "subheading_space_before_pt": 1,
+    "bullet_hanging_twips": 90,
+    "table_width_twips": 2740,
+    "table_font_pt": 6,
+    "table_line_spacing_240ths": 170,
+    "table_cell_margins_twips": {
+      "top": 0,
+      "right": 30,
+      "bottom": 0,
+      "left": 30
+    },
+    "table_border_color": "888888",
+    "table_border_pt": 0.25,
+    "table_after_pt": 3,
+    "code_font": "Consolas",
+    "code_inline_pt": 6,
+    "code_block_pt": 5.5,
+    "code_block_fill": "F2F2F2",
+    "header_font_pt": 5.5,
+    "header_color": "666666",
+    "header_line_height_pt": 8
   },
   "content": {
     "organization": "by-topic",
@@ -40,7 +64,8 @@
     "include_common_mistakes": true,
     "abbreviations": "define-unfamiliar",
     "fill_available_space": true,
-    "include_diagrams": "ask"
+    "include_diagrams": "ask",
+    "column_review_threshold_percent": 95
   },
   "delivery": {
     "formats": [

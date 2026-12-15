@@ -1,11 +1,11 @@
 ---
-name: artifact-template-prepal-cheat-sheet
-description: "Create or customize dense exam cheat sheets using the retained Prepal Cheat Sheet layout, with adjustable page count, typography, language, topic emphasis, and worked examples. Use when this template is selected or a similar compact exam aid is requested; not for a single homework explanation or study-calendar planning."
+name: prepal
+description: "Create or revise a dense exam note sheet, cheat sheet, feuille de notes or aide-mémoire from course material. Use Prepal for editable Word and printable PDF sheets with compact tables, formulas and code."
 ---
 
 # Prepal Cheat Sheet
 
-Reproduce the compact reference-sheet format the user approved: two printed pages, four columns per page, small text, blue topic headings, compact comparison tables, and editable mathematical equations. Adapt the content to the current course and the student's preferences. This is a standalone sheet-making skill; it does not require Prepal, calendar access, or a particular learning platform.
+Use the dense two-page Word design by default. Maximize useful information on each allowed side, including the last column. Preserve the chosen typography and readable structure. Match the formatting of a requested example while reclaiming unused space unless the student explicitly wants that space reserved.
 
 ## Reference and defaults
 
@@ -31,14 +31,14 @@ Use the available Documents skill and its retained-reference workflow, plus the 
 
 Use the measured settings in the layout reference and the selected preferences. Change direct run formatting as well as styles when adjusting typography; changing Normal alone will not change the reference's explicitly formatted text. Recompute table widths when paper geometry or column count changes. Preserve native equations, superscripts, subscripts, accents, and symbols. Keep a complete worked procedure together where practical.
 
-Treat the permitted pages as a space budget to use well, not only a maximum. With `content.fill_available_space` enabled, aim to fill the usable area of every page and column with relevant, source-supported information. After the first render, revisit substantial gaps against the coverage map and enrich compressed explanations, formula usage, procedures, distinctions, or common mistakes; use examples or diagrams only when selected. Reflow uneven columns and render again. The reference's blank space is not a limit on content capacity. See [the space-use guidance](references/layout-and-content.md#use-the-available-page-budget).
+With `content.fill_available_space` enabled, use continuous columns. Keep compact table, heading, subheading and code settings distinct from the body style. Inspect every column after rendering. Follow [the column review procedure](references/layout-and-content.md#use-the-available-page-budget) and use [the PDF checker](scripts/check_columns.py) when available. Reflow, restore useful details from the sources and render again. Review any column ending before the saved 95% threshold, any blank column or page, and large internal gaps. Look for useful additions even above that threshold. Preserve chosen examples and diagram preferences.
 
 If the content does not fit, remove repetition and tighten wording before reducing legibility. Do not silently shrink the selected font, widen the permitted page budget, or omit essential topics. Explain the tradeoff and ask which constraint may change when necessary. Do not fill spare space with unsupported facts or unrelated reference content.
 
 ## Verify and deliver
 
-Render the final DOCX and inspect every final page. Check the actual rendered page count, column reading order, tables, equations, clipping, glyphs, header content, and avoidable unused space in every column. A correct page count alone is not sufficient; when useful source-supported content remains, expand into substantial gaps and re-render before delivery. Export and verify the PDF if supported. If rendering or export is unavailable, deliver an explicitly unverified editable draft, not a claimed print-ready result. Do not imply that a retained preview proves pagination of newly written content.
+Render the final DOCX and inspect every final page. Check the actual rendered page count, column reading order, tables, equations, clipping, glyphs, header content and avoidable gaps. Respect any reserved space. Export and verify the PDF if supported. If rendering or export is unavailable, label the editable draft as unverified. The retained preview cannot verify pagination of newly written content.
 
-Deliver an editable DOCX and verified print-ready PDF by default, respecting requested formats. Keep an applied-preference summary, topic/source coverage map, excluded material, and unresolved gaps in a separate companion Markdown file, outside the exam page budget. Never report complete coverage while that map contains unresolved omissions.
+Deliver an editable DOCX and verified print-ready PDF by default, respecting requested formats. Keep an applied-preference summary, topic/source coverage map, excluded material, and unresolved gaps in a separate companion Markdown file, outside the exam page budget. Record the rendered page count, the column checks and any unavoidable gaps there. Never report complete coverage while that map contains unresolved omissions.
 
 State the paper size and actual-size/100% print setting, with no extra pages per sheet. The reference's 6.5-point text and narrow margins need a real-size print check; font substitution and printer hardware can affect readability. Suggest testing a few representative exercises with the sheet. Do not book sessions, create check-ins, or modify study progress merely because a sheet was generated.

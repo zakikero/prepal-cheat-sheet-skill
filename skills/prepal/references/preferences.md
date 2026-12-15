@@ -26,6 +26,9 @@ Reuse preferences already supplied in the conversation. Ask only material questi
 | `content.detail_mode` | Default `compact` favors concise definitions, formula usage, and procedures. `compact-worked` adds worked calculations when examples are selected; `step-by-step` allocates more room to methods; `formula-first` emphasizes formulas while retaining conditions and interpretation. |
 | `content.priority_topics` | Additional space for named difficulties, without assuming those are the only examinable topics. Keep course-specific priorities task-local unless the user explicitly wants them saved. |
 | `content.fill_available_space` | Default `true`: use nearly all usable page and column space for relevant, source-supported content; inspect gaps after rendering and enrich/reflow before delivery. This does not authorize changing the page limit, font size, or geometry, or adding padding. |
+| `content.column_review_threshold_percent` | Default 95. Review columns ending below this height and top or internal gaps exceeding the remaining 5%. This guides inspection when filling is enabled. |
+| `layout.column_flow` | Continuous by default. Reuse the visual density of supplied examples while reclaiming unused column space. Reserve writing room only when requested. |
+| Table, code and heading settings | Apply the component sizes and spacing in the JSON to their own runs. Table interline is expressed in 240ths of a line. Recompute widths for changed geometry. |
 | `content.include_worked_examples`, `content.include_diagrams` | Default `"ask"` for each. Ask whether the user wants examples, diagrams, both, or neither when not already specified. `true` includes the selected element where useful; `false` omits it. These choices are independent of filling the available space. |
 | Other content switches | Enable/disable comparison tables, procedures, or mistake reminders. Keep calculation-heavy methods usable with clear steps even when numerical examples are omitted. |
 | `delivery.formats` | Editable DOCX and PDF by default. Do not claim a PDF exists or is print-ready until export and rendered verification succeed. |
@@ -45,7 +48,7 @@ The examples are alternatives, not simultaneous defaults. If two printed pages, 
 
 For a new sheet, resolve the two inclusion choices independently. Reuse each explicit choice from the current request and ask only about examples or diagrams whose inclusion remains unspecified. Use one brief preference question, such as "Would worked examples, diagrams, both, or neither be useful for this sheet?" Combine it with any other missing information; do not ask for these choices again once answered. Continue reviewing sources while waiting. If no answer is available, use compact explanations and procedures and state that choice; do not silently treat optional elements as selected.
 
-Filling available space remains the default regardless of the answer. Expand relevant explanations, formula conditions and application steps, distinctions, and common mistakes when examples or diagrams are not selected. A previous sheet's subject, exercises, or visuals do not become permanent defaults.
+Filling available space remains the default regardless of the answer. If the user disables it, respect the requested whitespace and skip the expansion pass. Expand relevant explanations, formula conditions and application steps, distinctions, and common mistakes when examples or diagrams are not selected. A previous sheet's subject, exercises, or visuals do not become permanent defaults.
 
 ## Saving preferences
 
