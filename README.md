@@ -47,13 +47,14 @@ New skills are normally detected automatically. If the skill is not visible, sta
 - Maps the supplied course material before compressing it.
 - Includes required topics even when they have no practice exercise.
 - Keeps formulas usable with definitions, conditions, units, and application steps.
-- Uses exercises to prioritize space without treating them as an exam guarantee.
+- Searches the available course folders and documents for [past exams, exercises, worked examples and grading guides](skills/prepal/references/layout-and-content.md#review-exams-and-exercises).
+- Uses recurring question types and marking criteria to prioritize methods, checks and pitfalls. Records the supporting questions and any gaps in the companion.
 - Revisits avoidable blank areas after rendering and adds useful source-supported information.
 - Preserves the chosen page limit, geometry, font size, and legibility.
 - Checks every rendered page, equations, tables, and column boundaries.
 - Keeps scope, source discrepancies, exclusions, and unresolved gaps in a separate companion.
 
-Examples and diagrams are separate preferences. If no answer is available, the skill uses compact explanations and procedures rather than silently enabling those options.
+Prepal reviews practice material even when you leave solved examples off the sheet. Current exam instructions and exclusions take precedence over older material. If no relevant exercises are available, Prepal still builds the sheet from the course sources. Worked examples and diagrams remain separate preferences.
 
 ## Defaults and customization
 

@@ -2,6 +2,6 @@ interface:
   display_name: "Prepal Cheat Sheet"
   short_description: "Create dense, editable exam sheets from course materials"
   icon_large: "./assets/preview.png"
-  default_prompt: "Use $prepal to create a source-grounded study sheet from my course materials. Use all columns for relevant material, check the rendered gaps and ask about examples or diagrams when I have not specified them."
+  default_prompt: "Use $prepal to create a dense study sheet from my course materials. Look for past exams, exercises and solutions to guide emphasis. Check each column for gaps and ask about examples or diagrams if unspecified."
 policy:
   allow_implicit_invocation: true

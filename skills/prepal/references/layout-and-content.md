@@ -27,13 +27,19 @@ Apply these settings to each relevant text run and paragraph. The named Word sty
 
 Inspect both pages. The generic slots repeat to demonstrate density. Replace or remove all of them, including sample formulas, code and header text. Choose topics, table count and space per topic from the actual sources. Keep course details out of reusable assets.
 
-## Coverage before compression
+## Review exams and exercises
 
-Create a compact companion map with columns such as topic, source/page, exam status, sheet location, and coverage (`covered`, `partial`, `missing`, `excluded`, `unresolved`). Use PDF-viewer page numbers or actual slide numbers consistently. An exam-specific course section and explicit teacher exclusions outrank a random older exam.
+1. **Locate practice material.** Search the supplied files and the course locations authorized for this task, including nested folders and linked course resources. Respect any narrower source selection. Use folder names, filenames, contents and headings in the course language. Look for terms such as `intra`, `final`, `examen blanc`, `quiz`, `TD`, `TP`, `exercices`, `corrigé`, `barème`, `past paper`, `midterm`, `practice`, `assignment` and `solutions`. Inspect worked examples in slides, labs, review guides and end-of-chapter problems even when filenames are generic.
+2. **Check relevance.** Compare course, exam type, topics and session with the current instructor's scope and exclusions. Filter mixed documents question by question. An old final can inform an in-scope midterm method, but its other chapters stay out. An old question cannot override a current exclusion. Flag uncertain matches and conflicting answers.
+3. **Read the actual questions.** Pair each prompt with its correction or rubric when available. Capture the task, given data, expected answer format, steps earning credit, pitfalls and any explicit point values. Count a prompt, its solution and duplicate copies as one occurrence. Distinguish independent assessments from repeated versions of the same exercise. Inspect rendered pages for scans or diagrams when needed.
+4. **Allocate the space.** Reserve a useful minimum for each required concept. Then honor the student's requested emphasis and current assessment weights. Give more detail to recurring tasks in comparable exams, steps rewarded by rubrics, and difficult procedures practiced in exercises. Use isolated or older examples as weaker evidence. Avoid raw keyword counts and predictions about future questions. If space is tight, condense redundant examples before removing essential conditions or unpracticed topics.
+5. **Turn evidence into a usable entry.** For a calculation, give the selection rule, inputs, formula, steps and check. For a comparison, show the decisive difference. For a justification, state what must be demonstrated. If several questions ask for a minimal test suite, include how to produce a witness for every obligation and justify the lower bound. Add a solved case or diagram only when selected. Review the highest-priority tasks against the draft and restore missing steps when filling gaps.
 
-Check every required chapter, including conceptual subsections that have no exercise in the practice set. A chapter heading alone is not coverage: note which concepts or methods are actually summarized. Do not inherit omissions in this reference as proof that the omitted topic is never examinable.
+## Record coverage in the companion
 
-For a new subject, use its current sources. The reference's placeholder text is layout scaffolding, not syllabus content. Replace it with the new course material.
+Keep a compact map of topic, course source, exam status, practice evidence (file and question, page or slide), priority rationale, sheet location and coverage (`covered`, `partial`, `missing`, `excluded`, `unresolved`). Name the actual concepts covered. A heading alone is insufficient. Keep this evidence outside the printed pages.
+
+Summarize where you looked and which documents you reviewed. Distinguish no relevant practice found from material that could not be read or was only sampled. In either case continue using the available syllabus, objectives, course content and student priorities. Never infer that an unpracticed topic is excluded or claim to have reviewed inaccessible files.
 
 ## Keep the sheet executable
 
@@ -53,7 +59,7 @@ When `content.fill_available_space` is true, maximize the amount of distinct, us
 1. Render the draft. Check the actual page count and inspect all columns in reading order. With pypdfium2 and Pillow, run `python scripts/check_columns.py sheet.pdf` from the skill folder. Pass `--preferences applied.json` with a full task-local copy of the effective preferences if layout or page count changed. Otherwise perform the same check visually.
 2. The checker measures the last visible mark from the top of the usable column and the largest blank band inside it. It excludes margins and column separators. Review every empty or missing column, any ending below 95% and any top or interior gap greater than 5% of usable height at the default threshold. These are review signals. A low horizontal line or a diagram can distort the measure. Check visually even when the numbers pass.
 3. Clear unnecessary breaks, blank paragraphs and long keep-with-next chains. Keep headings with a first line and table rows intact. Allow long tables to flow between rows, repeating headers as needed. Move short related entries into gaps without breaking reading order or splitting a calculation that needs to stay together.
-4. Revisit the source map. Recover missing required concepts first, then conditions, notation, steps, contrasts, exceptions and errors. Fit short useful reminders into smaller spaces. Include worked examples or diagrams only when selected. Verify all additions and refresh the companion.
+4. Revisit the source map. Recover missing required concepts first. Then use the practice review to restore the highest-priority steps, conditions, contrasts and common mistakes that fit. Include worked examples or diagrams only when selected. Verify all additions and refresh the companion.
 5. Render and check again after each change. Continue while a useful addition fits or reflow improves coverage. Stop when no useful improvement fits the constraints. Document unavoidable gaps in the companion. Never pad, duplicate, invent facts, shrink the selected fonts, inflate spacing or add pages to hit a number.
 
 ## Fit and final checks
