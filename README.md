@@ -26,6 +26,17 @@ The agent should locate its built-in Skill Installer and use the available Pytho
 
 The built-in installer copies the entire skill directory, including the reference and preferences. Its default destination is under `$CODEX_HOME/skills`, or `~/.codex/skills` when `CODEX_HOME` is unset. Let your agent resolve the paths for your installation. The installer stops if the destination already exists; it does not automatically update an existing skill.
 
+## What to share
+
+Start with one useful document or paste the notes you have. You can also share a course folder. Prepal suggests the most useful missing sources and continues with what is available.
+
+| If you have… | How Prepal uses it |
+| --- | --- |
+| Exam instructions | Confirms chapters, exclusions and permitted pages. |
+| Notes or slides | Checks concepts, notation, formulas and methods. |
+| Exercises or past exams | Identifies recurring tasks and tests the draft on actual questions. |
+| Corrections or marking guides | Checks which steps, justifications and answer formats earn credit. |
+
 ## Use it
 
 On your next turn, attach your course files or provide their folder and ask:
@@ -49,6 +60,7 @@ New skills are normally detected automatically. If the skill is not visible, sta
 - Keeps formulas usable with definitions, conditions, units, and application steps.
 - Searches the available course folders and documents for [past exams, exercises, worked examples and grading guides](skills/prepal/references/layout-and-content.md#review-exams-and-exercises).
 - Uses recurring question types and marking criteria to prioritize methods, checks and pitfalls. Records the supporting questions and any gaps in the companion.
+- Runs a [critical review](skills/prepal/references/layout-and-content.md#critical-review) before delivery. When enough material exists, Prepal saves fresh questions to test the draft, repairs gaps and retries the affected tasks. With notes alone it checks those sources and states the limits of the review.
 - Revisits avoidable blank areas after rendering and adds useful source-supported information.
 - Preserves the chosen page limit, geometry, font size, and legibility.
 - Checks every rendered page, equations, tables, and column boundaries.

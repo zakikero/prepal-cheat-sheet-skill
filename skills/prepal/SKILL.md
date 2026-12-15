@@ -15,13 +15,15 @@ The retained DOCX is a style reference, not the syllabus for a new course. Keep 
 
 ## Establish the sheet contract
 
-Reuse facts already supplied. Ask only for missing information that changes the result: course and sources, examinable sections and exclusions, whether notes are permitted, and the allowed number of printed sides. Two double-sided physical sheets mean four printed pages, not two. The saved two-page target is a design preference, never evidence of exam permission; confirmed exam restrictions override it. When permission is unknown, describe the result as a study aid rather than exam-approved notes.
+Start with what the student has. One useful document, a few pasted notes or a partial draft can support a focused sheet. Check the available course materials before asking for more. When important evidence is missing, briefly explain in the student's language which additional files would help most and why. Invite them to share the relevant course folder if convenient. Make this offer once and continue without waiting for optional uploads. If they have nothing else, respect that. With no usable subject content, ask for the smallest useful input, such as a passage from their notes.
+
+Use current exam instructions for allowed resources, scope, exclusions and printed sides. Two double-sided sheets allow four printed pages. When rules are unknown, use the saved layout for a study aid and identify unconfirmed scope or permissions. A partial source supports partial coverage. Preserve spare space when material runs out.
 
 Reuse the saved layout unless the user changes it. For a new sheet, when worked examples or diagrams have not been specified, ask one compact preference question about whether either would be useful; combine it with other necessary questions. Do not inherit these choices from the reference or a previous course. Reuse explicit choices already supplied and do not ask again. Read [preferences](references/preferences.md) for inclusion choices, fallback behavior, and saved defaults. Do not require a questionnaire or raw JSON editing.
 
 ## Find practice material and prioritize content
 
-Before selecting or revising content, actively search the available course folders, subfolders and documents for relevant past or mock exams, exercises, worked examples, solutions and marking guides. Follow [the practice review](references/layout-and-content.md#review-exams-and-exercises) even when the student wants no worked examples on the sheet. Read the questions and available solutions. Identify what students have to do, justify or avoid.
+Before selecting or revising content, actively search the available course folders, subfolders and documents for relevant past or mock exams, exercises, worked examples, solutions and marking guides. Follow [the practice review](references/layout-and-content.md#review-exams-and-exercises) even when the student wants no worked examples on the sheet. When the collection permits, reserve fresh questions for the final check before reading their solutions. Use the other materials to identify what students have to do, justify or avoid.
 
 Map the current scope to sources before compressing. Give every required topic useful coverage, including those absent from practice. Use the strongest relevant question patterns, grading criteria and the student's priorities to decide which methods deserve extra space. Apply the same priorities when filling gaps. Record the evidence and any access limits in the companion. If no relevant practice is available, proceed from the course material.
 
@@ -37,10 +39,14 @@ With `content.fill_available_space` enabled, use continuous columns. Keep compac
 
 If the content does not fit, remove repetition and tighten wording before reducing legibility. Do not silently shrink the selected font, widen the permitted page budget, or omit essential topics. Explain the tradeoff and ask which constraint may change when necessary. Do not fill spare space with unsupported facts or unrelated reference content.
 
+## Review the draft automatically
+
+Before delivery, always perform a [critical review](references/layout-and-content.md#critical-review) using the evidence available. Check the instructor's conventions and whether the sheet actually supports the required tasks. Try representative questions when available, compare with the grading criteria when supplied, fix the most consequential gaps and retest. This review applies even with a single source or when space filling is disabled.
+
 ## Verify and deliver
 
 Render the final DOCX and inspect every final page. Check the actual rendered page count, column reading order, tables, equations, clipping, glyphs, header content and avoidable gaps. Respect any reserved space. Export and verify the PDF if supported. If rendering or export is unavailable, label the editable draft as unverified. The retained preview cannot verify pagination of newly written content.
 
-Deliver an editable DOCX and verified print-ready PDF by default, respecting requested formats. Keep an applied-preference summary, topic/source coverage map, practice-based priorities, excluded material, and unresolved gaps in a separate companion Markdown file, outside the exam page budget. Record the rendered page count, the column checks and any unavoidable gaps there. Never report complete coverage while that map contains unresolved omissions.
+Deliver an editable DOCX and verified print-ready PDF by default, respecting requested formats. Keep preferences, the source and coverage map, priorities, exclusions and the actual review results in a separate Markdown companion. Record the rendered page count, column checks, remaining gaps and anything that could not be verified. Never report complete coverage while required topics remain unresolved.
 
 State the paper size and actual-size/100% print setting, with no extra pages per sheet. The reference's 6.5-point text and narrow margins need a real-size print check; font substitution and printer hardware can affect readability. Suggest testing a few representative exercises with the sheet. Do not book sessions, create check-ins, or modify study progress merely because a sheet was generated.
